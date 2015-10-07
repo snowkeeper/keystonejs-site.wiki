@@ -9,3 +9,14 @@ In place of webpack / browserify we will use [System.js](https://github.com/syst
 * SPA using React and React-Router
 * Add Keystone to current express setup
 * Build process to deploy static version to `gh-pages` branch
+
+#### Conventions  
+Throughout we will make reference to our source repo [KeystoneJS.com](https://github.com/keystonejs/keystonejs-site).  Remember to replace these instances with your own repo.  
+
+#### Prepare
+We will start by cloning our repo and creating a new branch.  
+```javascript  
+git clone git@github.com:keystonejs/keystonejs-site.git
+cd keystonejs-site
+git checkout -b spa
+```  
